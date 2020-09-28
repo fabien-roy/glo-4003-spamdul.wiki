@@ -1,4 +1,4 @@
-Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](TODO).
+Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs).
 
 C'est aussi durant cette remise que nous avons : 
 
