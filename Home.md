@@ -1,5 +1,5 @@
 # SPAMD-UL
-## Application de gestion de vignettes de stationnement
+## Système de péage avancé pour véhicule utilisé localement
 
 Bienvenue au Wiki de SPAMD-UL, le projet pour le cours GLO-4003 de l'équipe 4 : L'inquisition espagnole.
 
