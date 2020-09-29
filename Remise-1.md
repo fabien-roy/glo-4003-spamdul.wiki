@@ -26,4 +26,4 @@ TODO
 
 # API
 
-Les routes disponibles dans notre notre [GitHub Pages](https://glo4003ul.github.io/a20-eq4/).
+Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-eq4/). Ces pages sont généré via une représentation de notre API REST en RAML.
