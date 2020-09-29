@@ -6,8 +6,9 @@ Durant cette remise que nous avons :
  - Construit nos pipelines de CI et CD
  - Documenté notre API avec RAML
  - Remis une documentation C4
+ - Complété les récits 1 à 4 de l'aventure 1
 
-# Stories
+# Récits
 
 Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
 
