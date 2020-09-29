@@ -1,3 +1,5 @@
+La première remise est le 1er octobre 2020.
+
 Durant cette remise que nous avons : 
 
  - Déterminé notre architecture de base
