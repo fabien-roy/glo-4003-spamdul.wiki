@@ -1,8 +1,26 @@
-Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs).
-
-C'est aussi durant cette remise que nous avons : 
+Durant cette remise que nous avons : 
 
  - Déterminé notre architecture de base
  - Construit nos pipelines de CI et CD
  - Documenté notre API avec RAML
  - Remis une documentation C4
+
+# Stories
+
+Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
+
+# Burndown chart
+
+TODO
+
+# Architecture logicielle
+
+TODO
+
+# Design patterns
+
+TODO
+
+# API
+
+Les routes disponibles dans notre notre [GitHub Pages](https://glo4003ul.github.io/a20-eq4/).
