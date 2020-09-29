@@ -24,7 +24,9 @@ Un problème de notre architecture en date de la remise 1 est le manque de sépa
 
 Aussi, notre structure de fichier est composée d'abord en couche (`api`, `domain`, ...) puis en module (`account`, `parking`, ...). Nous allons inverser cela à la remise 2.
 
-TODO : Documentation C4 (C3)
+## Documentation C4
+
+TODO
 
 # Design patterns
 
