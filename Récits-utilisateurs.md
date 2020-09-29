@@ -32,7 +32,7 @@ En tant que Jérôme, j’achète une vignette de stationnement dans la zone la 
  - Jérôme peut décider de recevoir le code par courriel ou pour un supplément de 5 $ par la poste.
  - S’il décide de l’option postale. Jérôme indique son adresse postale.
 
-### Récit 3
+## Récit 3
 
 En tant qu’automobiliste, quand j’entre sur le campus avec ma voiture, pour qu’on me laisse le passage, je dois valider en donnant le code dans une des 5 entrées du campus
 
