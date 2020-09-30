@@ -13,7 +13,7 @@ Durant cette remise que nous avons :
 Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
 
 # Burndown chart
-![](https://imgur.com/a/m3GdInq)
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/m3GdInq"  ><a href="//imgur.com/a/m3GdInq"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 ![Burndown Chart de tous les réçits divisés en issues](https://imgur.com/a/m3GdInq)
 
 # Architecture logicielle
@@ -45,7 +45,7 @@ TODO
 
 ## Considérés, mais pas retenus
 
- - `Observer` : Pour l'envoi de courriel en écoutant ce qui se passe dans les services. On a décidé de l'omettre pour l'instant, puisque l'utilisation est encore assez simple. Il sera ajouté seulement si ce côté de l'application se complexifie.
+ - TODO
 
 # API
 
