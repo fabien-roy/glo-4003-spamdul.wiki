@@ -13,7 +13,7 @@ Durant cette remise que nous avons :
 Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
 
 # Burndown chart
-![](https://imgur.com/a/m3GdInq)
+![](https://i.imgur.com/FtP83vD.png)
 asdads
 
 ![Burndown Chart de tous les réçits divisés en issues](https://imgur.com/a/m3GdInq)
