@@ -33,7 +33,7 @@ https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=shari
 
 ![Diagramme C1](https://i.imgur.com/RS1DMjk.png)
 ![Diagramme C2](https://i.imgur.com/A9cszU0.png)
-![Diagramme C3](https://i.imgur.com/1pXhsjF.png)
+![Diagramme C3](https://i.imgur.com/uSVIHZy.png)
 # Design patterns
 
 ## Utilisés dans le logiciel
