@@ -29,16 +29,21 @@ Notre logiciel se définit selon une architecture hexagonale (ports and adapters
 Notre structure de fichier est composée d'abord en module (`account`, `parking`, ...) puis en couche (`api`, `domain`, ...).
 
 ## Documentation C4
-https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing
 
-## Contexte : 
+Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing) permet de visualiser ces diagrammes dans diagrams.net de façon interactive.
+
+### Contexte
+
 ![Diagramme C1](https://i.imgur.com/RS1DMjk.png)
 
-## Container : 
+### Container
+
 ![Diagramme C2](https://i.imgur.com/A9cszU0.png)
 
-## Component : 
+### Component
+
 ![Diagramme C3](https://i.imgur.com/uSVIHZy.png)
+
 # Design patterns
 
 ## Utilisés dans le logiciel
