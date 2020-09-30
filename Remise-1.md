@@ -16,11 +16,11 @@ Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateur
 
 ## Burndown chart de tous les récits complétés
 
-![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/a2Zjko8.png)
+[![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/a2Zjko8.png)](https://i.imgur.com/a2Zjko8.png)
 
 ## Burndown chart par récit
 
-![Burndown Chart par récit](https://i.imgur.com/kdhzgFM.png)
+[![Burndown Chart par récit](https://i.imgur.com/kdhzgFM.png)](https://i.imgur.com/kdhzgFM.png)
 
 # Architecture logicielle
 
@@ -34,15 +34,15 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ### Contexte
 
-![Diagramme C1](https://i.imgur.com/RS1DMjk.png)
+[![Diagramme C1](https://i.imgur.com/RS1DMjk.png)](https://i.imgur.com/RS1DMjk.png)
 
 ### Container
 
-![Diagramme C2](https://i.imgur.com/A9cszU0.png)
+[![Diagramme C2](https://i.imgur.com/A9cszU0.png)](https://i.imgur.com/A9cszU0.png)
 
 ### Component
 
-![Diagramme C3](https://i.imgur.com/uSVIHZy.png)
+[![Diagramme C3](https://i.imgur.com/uSVIHZy.png)](https://i.imgur.com/uSVIHZy.png)
 
 # Design patterns
 
