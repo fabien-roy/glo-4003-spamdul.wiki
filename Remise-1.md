@@ -1,6 +1,6 @@
 La première remise est le 1er octobre 2020.
 
-Durant cette remise que nous avons : 
+Durant cette remise nous avons : 
 
  - Déterminé notre architecture de base
  - Construit nos pipelines de CI et CD
@@ -58,3 +58,4 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 # Dette technique
 
  - La couche `filesystem` est utilisée par le domaine dans le module `offenses`. Cette partie a été fait à la fin du développement de la remise 1 et devra être refait en partie. Nous utiliseront plutôt des patrons de conception nous permettant de ne pas dépendre de technologie externe au domaine dans le domaine.
+ - La validation d'infractions ne tient pas compte de la journée de validité de la vignette, puisque les critères d'acceptation indique qu'il faut entrer l'heure, mais pas la date. Cela pourra être corrigé à la remise 2 si besoin est.
