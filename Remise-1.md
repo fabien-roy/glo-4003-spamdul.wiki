@@ -13,7 +13,9 @@ Durant cette remise que nous avons :
 Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
 
 # Burndown chart
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/m3GdInq"  ><a href="//imgur.com/a/m3GdInq"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](https://imgur.com/a/m3GdInq)
+asdads
+
 ![Burndown Chart de tous les réçits divisés en issues](https://imgur.com/a/m3GdInq)
 
 # Architecture logicielle
