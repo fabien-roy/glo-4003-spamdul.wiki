@@ -13,11 +13,11 @@ Durant cette remise nous avons :
 Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
 
 # Burndown chart
-Burndown chart de tous les réçits complétés : 
-![Burndown Chart de tous les réçits divisés en issues](https://i.imgur.com/a2Zjko8.png)
+Burndown chart de tous les récits complétés : 
+![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/a2Zjko8.png)
 
-Burndown chart par réçit : 
-![Burndown Chart par réçit](https://i.imgur.com/kdhzgFM.png)
+Burndown chart par récit : 
+![Burndown Chart par récit](https://i.imgur.com/kdhzgFM.png)
 
 
 # Architecture logicielle
