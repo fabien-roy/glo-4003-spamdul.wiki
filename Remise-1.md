@@ -31,8 +31,13 @@ Notre structure de fichier est composée d'abord en module (`account`, `parking`
 ## Documentation C4
 https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing
 
+Contexte : 
 ![Diagramme C1](https://i.imgur.com/RS1DMjk.png)
+
+Container : 
 ![Diagramme C2](https://i.imgur.com/A9cszU0.png)
+
+Component : 
 ![Diagramme C3](https://i.imgur.com/uSVIHZy.png)
 # Design patterns
 
