@@ -14,7 +14,7 @@ Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateur
 
 # Burndown chart
 Burndown chart de tous les réçits complétés : 
-![Burndown Chart de tous les réçits divisés en issues](https://i.imgur.com/FtP83vD.png)
+![Burndown Chart de tous les réçits divisés en issues](https://i.imgur.com/Zw8NyrA.png)
 
 Burndown chart par réçit : 
 ![Burndown Chart par réçit](https://i.imgur.com/kdhzgFM.png)
