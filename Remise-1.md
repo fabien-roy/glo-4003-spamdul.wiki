@@ -50,3 +50,7 @@ TODO
 # API
 
 Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-eq4/). Ces pages sont généré via une représentation de notre API REST en RAML.
+
+# Dette techniques
+
+ - La couche `filesystem` est utilisée par le domaine dans le module `offenses`. Cette partie a été fait à la fin du développement de la remise 1 et devra être refait en partie. Nous utiliseront plutôt des patrons de conception nous permettant de ne pas dépendre de technologie externe au domaine dans le domaine.
