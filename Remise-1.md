@@ -22,7 +22,7 @@ Burndown chart par récit :
 
 # Architecture logicielle
 
-Notre logiciel possède une architecture hexagonale (Port and adapter). Nos couches externes (les ports) sont les couches `api`, les ressources REST, `infrastructure`, notre persistance, `filesystem`, pour gérer les fichiers de système et `smtp`, pour l'envoi de courriel. Notre domaine est au centre de cette architecture. Entre les couches externes et le domaine se retrouvent les couches servant de ponts (`assemblers`), d'orchestration (`services`) et les exceptions (`exceptions`).
+Notre logiciel possède une architecture hexagonale (ports and adapters architecture). Nos couches externes (les ports) sont les couches `api`, les ressources REST, `infrastructure`, notre persistance, `filesystem`, pour gérer les fichiers de système et `smtp`, pour l'envoi de courriel. Notre domaine est au centre de cette architecture. Entre les couches externes et le domaine se retrouvent les couches servant de ponts (`assemblers`), d'orchestration (`services`) et les exceptions (`exceptions`).
 
 Notre structure de fichier est composée d'abord en module (`account`, `parking`, ...) puis en couche (`api`, `domain`, ...).
 
