@@ -1,6 +1,6 @@
 La première remise est le 1er octobre 2020.
 
-Durant cette remise nous avons : 
+Au cours de cette itération nous avons : 
 
  - Déterminé notre architecture de base
  - Construit nos pipelines de CI et CD
