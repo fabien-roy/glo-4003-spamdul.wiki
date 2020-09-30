@@ -7,11 +7,11 @@ Nous mettrons ici les divers rapports à fournir avec notre code.
 
 ## Contributions
 
-| Nom                       | Pseudo GitHub   |
-| ------------------------- | --------------- |
-| Olivier Gingras           | olgin2          |
-| Philippe Jones            | ArcadeGamer     |
-| Fabien Roy                | ExiledNarwal28  |
-| Raphaël Bouchard          | raphaelbouch    |
-| Laurence Provost          | Lapro15         |
-| Jean-Christophe Bourgault | JCBoorgo        |
+| Nom                       | Pseudo GitHub   | IDUL ulaval.ca |
+| ------------------------- | --------------- | -------------- |
+| Olivier Gingras           | olgin2          | 111 181 997    |
+| Philippe Jones            | ArcadeGamer     | 111 181 051    |
+| Fabien Roy                | ExiledNarwal28  | 111 182 819    |
+| Raphaël Bouchard          | raphaelbouch    | 111 167 171    |
+| Laurence Provost          | Lapro15         | 111 008 964    |
+| Jean-Christophe Bourgault | JCBoorgo        | 111 183 657    |
