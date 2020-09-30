@@ -1,3 +1,5 @@
+**Ce rapport est hébergé sur le [wiki de notre projet](https://github.com/GLO4003UL/a20-eq4/wiki).**
+
 La première remise est le 1er octobre 2020.
 
 Au cours de cette itération, nous avons : 
