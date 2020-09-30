@@ -30,7 +30,23 @@ TODO
 
 # Design patterns
 
-TODO
+## Utilisés dans le logiciel
+
+ - `Service layer` : Afin d'orchestrer les opérations dans notre domaine, nous utilisons des classes de service. Celles-ci s'occupe simplement d'administrer qui fait quoi et quand. Ces classes s'occupent de l'ordre logique des choses, plutôt que des algorithmes agissant directement sur les données.
+ - `Repository` : Pour accéder à notre persistance depuis le domaine, nous utilisons un interface de `Repository` injecté dans nos services. Notre persistance actuelle est simplement sauvegardé dans la mémoire vive.
+ - `Assembler` : Pour faire le pont entre nos objets de domaines et nos DTOs, nous utilisons des classes permettant d'assembler un objet d'une couche à une autre.
+ - `Factory` : Afin de construire un objet de domaine valide, nous utilisons des classes de création. Ces classes permettent de construire un objet en fonction de certain paramètres et/ou de lui donner un identifiant unique (`id`, `code`, ...).
+ - `Object Mother` : Nos tests utilisent des valeurs aléatoires. Ces dernières doivent être valides selon nos règles d'affaire. Pour cela nous utilisons des classes possédant des méthodes statiques de création pour différents attributs de nos objets de domaine.
+ - `Builder` : Afin de construire des objet de domaines avec des valeurs aléatoires toujours valides selon nos règles d'affaire, nos tests utilisent des classes de construction. Nous jumelons ce concept à celui d'`Object Mother`. Au sein de nos tests, on peut retrouver un objet de domaine avec `Object Mother` et sans `Builder`, mais jamais l'opposé.
+
+## Considérés, mais pas encore implantés
+
+ - `Strategy` : Pour le calcul du montant dû à cause d'infractions, nous avons pensé injecter une stratégie de calcul à l'objet de domaine `Bill`. Ceci est une amélioration prévue pour la remise 2.
+ - `Bridge` : Afin d'obtenir le bon fichier, nous avons pensé utiliser le patron de conception `Bridge`, qui permettrait d'injecter dans nos classes de calcul une classe permettant de lire un fichier et d'en ressortir les données. Nous n'aurions ainsi pas lier le concept de type de fichier à classe qui ne sert qu'à calculer. Ceci est un changement à venir.
+
+## Considérés, mais pas retenus
+
+ - TODO
 
 # API
 
