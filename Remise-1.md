@@ -29,7 +29,7 @@ Notre logiciel se définit selon une architecture hexagonale (ports and adapters
 Notre structure de fichier est composée d'abord en module (`account`, `parking`, ...) puis en couche (`api`, `domain`, ...).
 
 ## Documentation C4
-https://app.diagrams.net/#G1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX
+https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing
 TODO
 
 # Design patterns
