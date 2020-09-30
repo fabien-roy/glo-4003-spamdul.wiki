@@ -45,7 +45,7 @@ TODO
 
 ## Considérés, mais pas retenus
 
- - TODO
+ - `Observer` : Pour l'envoi de courriel en écoutant ce qui se passe dans les services. On a décidé de l'omettre pour l'instant, puisque l'utilisation est encore assez simple. Il sera ajouté seulement si ce côté de l'application se complexifie.
 
 # API
 
