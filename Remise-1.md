@@ -36,7 +36,7 @@ Nos couches externes (les ports) sont :
  - `smtp` : L'envoi de courriel
  - `console` : L'écriture dans la console (pour remplacer l'envoi par la poste)
 
-Entre les couches externes et le domaine se retrouvent les couches
+Entre les couches externes et le domaine se retrouvent les couches :
 
  - `assemblers` : Pont entre les DTOs et objets de domaines
  - `services` : Orchestration du domaine, indications aux différentes classes dans un ordre précis
