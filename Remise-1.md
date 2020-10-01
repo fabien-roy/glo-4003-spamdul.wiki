@@ -42,7 +42,7 @@ Entre les couches externes et le domaine se retrouvent les couches :+1:
  - `services` : Orchestration du domaine, indications aux différentes classes dans un ordre précis
  - `exceptions` : Les erreurs possibles dans l'application
 
-Notre structure de fichier est composée d'abord en module (`account`, `parking`, ...) puis en couche (`api`, `domain`, ...).
+Notre structure de fichier est composée d'abord en module (`accounts`, `parkings`, ...) puis en couche (`api`, `domain`, ...).
 
 ## Documentation C4
 
