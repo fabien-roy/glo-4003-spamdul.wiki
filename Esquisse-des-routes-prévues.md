@@ -7,9 +7,9 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
   GET : Informations sur un utilisateur
     /amountDue
       POST : Paiement fait pour l’utilisateur
-      GET : Montant dû pour un utilisateur
+      GET : Montant dû pour pour l'utilisateur
     /cars
-      POST : Ajout d’un véhicule à un utilisateur
+      POST : Ajout d’un véhicule à l'utilisateur
     /accessPasses
       POST : Ajout d’une passe d’accès pour l’utilisateur
     /parkingStickers
