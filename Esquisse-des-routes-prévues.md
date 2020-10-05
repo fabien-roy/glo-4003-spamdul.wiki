@@ -6,8 +6,9 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
   /:accountId
   GET : Informations sur un utilisateur
     /bills
-      POST : Paiement fait pour l’utilisateur
       GET : Montant dû pour pour l'utilisateur
+      /:billId
+        POST : Paiement fait pour l’utilisateur
     /cars
       POST : Ajout d’un véhicule à l'utilisateur
     /accessPasses
