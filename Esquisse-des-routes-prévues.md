@@ -50,7 +50,7 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │ ├─/accessPasses
 │ │   GET : Informations (et utilisation) sur les ventes des accès
 │ │     Query param : year (cette année-ci [default])
-│ │     Query param : consumptionType (optionnel)
+│ │     Query param : byConsumptionType (false [default])
 │ └─/offenses
 │     GET : Informations (et utilisation) sur les ventes des infractions
 │       Query param : year (cette année-ci [default])
