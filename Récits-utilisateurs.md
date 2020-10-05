@@ -65,7 +65,7 @@ En tant que Karine, je veux connaître le budget alloué pour mon programme pour
 ### Critère d’acceptation
  - Quand je finance une initiative, je dois décider du montant et le nom de l’initiative que je veux financer.
  - Je peux consulter les initiatives que j’ai financées depuis le début du programme
- - 40 % des fonds rapportés par l’utilisation des stationnements et des accès au campus sont alloués au programme de mobilité durable du campus
+ - 0 % des fonds rapportés par l’utilisation des stationnements et des accès au campus sont alloués au programme de mobilité durable du campus
  - Une nouvelle initiative se voit attribuer un nouveau code que je pourrais utiliser dans le futur pour faciliter l’attribution de fonds.
 
 ## Récit 7
@@ -73,10 +73,10 @@ En tant que Karine, je veux connaître le budget alloué pour mon programme pour
 En tant que Karine, je veux connaître les revenus du programme accès campus et stationnement pour constater si le programme incite la mobilité durable.
 
 ### Critère d’acceptation
- - Quand je finance une initiative, je dois décider du montant et le nom de l’initiative que je veux financer.
- - Je peux consulter les initiatives que j’ai financées depuis le début du programme
- - 40 % des fonds rapportés par l’utilisation des stationnements et des accès au campus sont alloués au programme de mobilité durable du campus
- - Une nouvelle initiative se voit attribuer un nouveau code que je pourrais utiliser dans le futur pour faciliter l’attribution de fonds à cette initiative
+ - Je peux consulter les ventes totales de droits d’accès pour l’année universitaire courante
+ - Je peux consulter les ventes de droits d’accès en fonction des types de voitures
+ - Je peux savoir quel montant des infractions remboursées fait partie des revenues du programme de mobilité durable
+ - Je peux consulter les ventes de vignettes de stationnement pour l’année courante
 
 ## Récit 8
 
