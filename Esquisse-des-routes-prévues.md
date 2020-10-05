@@ -42,8 +42,7 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │ ├─/availableAmount
 │ │   GET : Argent disponible pour les initiatives
 │ └─/:initiativeCode
-│   └─/addAmount
-│       POST : Ajout d’un montant à une initiative
+│     POST : Ajout d’un montant à une initiative
 ├─/profits
 │ ├─/parkingStickers
 │ │   GET : Informations (et utilisation) sur les ventes des vignettes
