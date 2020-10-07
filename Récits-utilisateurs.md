@@ -65,7 +65,7 @@ En tant que Karine, je veux connaître le budget alloué pour mon programme pour
 ### Critère d’acceptation
  - Quand je finance une initiative, je dois décider du montant et le nom de l’initiative que je veux financer.
  - Je peux consulter les initiatives que j’ai financées depuis le début du programme
- - 0 % des fonds rapportés par l’utilisation des stationnements et des accès au campus sont alloués au programme de mobilité durable du campus
+ - 40 % des fonds rapportés par l’utilisation des stationnements et des accès au campus sont alloués au programme de mobilité durable du campus
  - Une nouvelle initiative se voit attribuer un nouveau code que je pourrais utiliser dans le futur pour faciliter l’attribution de fonds.
 
 ## Récit 7
