@@ -51,7 +51,7 @@ Notre structure de fichier est composée d'abord en module (`accounts`, `parking
 
 Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing) permet de visualiser ces diagrammes dans diagrams.net de façon interactive.
 
-### Contexte
+### Context
 
 [![Diagramme C1](https://i.imgur.com/RS1DMjk.png)](https://i.imgur.com/RS1DMjk.png)
 
@@ -63,7 +63,7 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 [![Diagramme C3](https://i.imgur.com/uSVIHZy.png)](https://i.imgur.com/uSVIHZy.png)
 
-# Design patterns
+# Patrons de conception
 
 ## Utilisés dans le logiciel
 
