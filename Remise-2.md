@@ -2,19 +2,20 @@
 
 **Ce rapport est hébergé sur le [wiki de notre projet](https://github.com/GLO4003UL/a20-eq4/wiki).**
 
-La première remise est le 1er octobre 2020.
+La deuxième remise a comme date le 25 octobre 2020.
 
 Au cours de cette itération, nous avons : 
 
- - Déterminé notre architecture de base
- - Construit nos pipelines de CI et CD
- - Documenté notre API avec RAML
- - Remis une documentation C4
- - Complété les récits 1 à 4 de l'aventure 1
+ - Continuer notre documentation, soit ce présente rapport et la documentation d'API
+ - Complété les récits 6 à 8 de l'aventure 1
+ - TODO
 
 # Récits
 
-Notre remise 1 comporte les [récits 1 à 4 de l'aventure 1](Récits-utilisateurs). Tous ces récits sont complétés.
+Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs).
+
+ - Remise 1 : Aventure 1, récits 1 à 4
+ - Remise 1 : Aventure 1, récits 6 à 8
 
 # Burndown chart
 
