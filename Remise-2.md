@@ -14,7 +14,7 @@ Au cours de cette itération, nous avons :
 Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs).
 
  - Remise 1 : Aventure 1, récits 1 à 4
- - Remise 1 : Aventure 1, récits 6 à 8
+ - Remise 2 : Aventure 1, récits 6 à 8
 
 # Burndown chart
 
