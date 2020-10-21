@@ -7,11 +7,12 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │ └─/:accountId
 │   │ GET : Informations sur un utilisateur
 │   ├─/bills
-│   │ │ GET : Montant dû pour pour l'utilisateur
+│   │ │ GET : Liste des factures de l'utilisateur
 │   │ └─/:billId
-│   │     POST : Paiement fait pour l’utilisateur
+│   │     POST : Paiement pour une facture de l’utilisateur
 │   ├─/cars
 │   │   POST : Ajout d’un véhicule à l'utilisateur
+│   │   GET : Liste des véhicules de l'utilisateur
 │   ├─/accessPasses
 │   │   POST : Ajout d’une passe d’accès pour l’utilisateur
 │   ├─/parkingStickers
@@ -24,6 +25,8 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │       │     Query param : fastCharge
 │       └─/disconnect
 │           POST : Fin du chargement électrique
+├─/parkingAreas
+│   GET : Informations sur les zones de stationnements
 ├─/gateEntry
 │ ├─/validateAccessPass
 │ │ └─/:accessPassCode
