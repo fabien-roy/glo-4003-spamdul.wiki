@@ -6,7 +6,8 @@ Au cours de cette itération, nous avons :
 
  - Continuer notre documentation, soit ce présente rapport et la documentation d'API
  - Complété les récits 6 à 8 de l'aventure 1
- - TODO
+ - Corrigé des erreurs de logique diverses suivant la remise 1
+ - Implémenté les concepts d'argent et de factures à l'application
 
 # Récits
 
