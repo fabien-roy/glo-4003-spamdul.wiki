@@ -26,7 +26,7 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │       └─/disconnect
 │           POST : Fin du chargement électrique
 ├─/parkingAreas
-│   GET : Informations sur les zones de stationnements
+│   GET : Informations sur les zones de stationnement
 ├─/gateEntry
 │ ├─/validateAccessPass
 │ │ └─/:accessPassCode
