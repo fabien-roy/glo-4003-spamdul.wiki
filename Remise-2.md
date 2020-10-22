@@ -18,6 +18,8 @@ Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs)
 
 # Burndown chart
 
+TODO : Valider, ceci est copié du rapport de la remise 1
+
 ## Burndown chart de tous les récits complétés
 
 [![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/a2Zjko8.png)](https://i.imgur.com/a2Zjko8.png)
@@ -27,6 +29,8 @@ Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs)
 [![Burndown Chart par récit](https://i.imgur.com/kdhzgFM.png)](https://i.imgur.com/kdhzgFM.png)
 
 # Architecture logicielle
+
+TODO : Valider, ceci est copié du rapport de la remise 1
 
 Notre logiciel se définit selon une architecture hexagonale (ports and adapters architecture). Notre domaine est au centre de cette architecture.
 
@@ -48,6 +52,8 @@ Notre structure de fichier est composée d'abord en module (`accounts`, `parking
 
 ## Documentation C4
 
+TODO : Valider, ceci est copié du rapport de la remise 1
+
 Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing) permet de visualiser ces diagrammes dans diagrams.net de façon interactive.
 
 ### Context
@@ -63,6 +69,8 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 [![Diagramme C3](https://i.imgur.com/uSVIHZy.png)](https://i.imgur.com/uSVIHZy.png)
 
 # Patrons de conception
+
+TODO : Valider, ceci est copié du rapport de la remise 1
 
 ## Utilisés dans le logiciel
 
@@ -91,5 +99,8 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 
 # Dette technique
 
- - La couche `filesystem` est utilisée par le domaine dans le module `offenses`. Cette partie a été faite à la fin du développement de la remise 1 et devra être refaite en partie. Nous utiliserons plutôt des patrons de conception nous permettant de ne pas dépendre de technologie externe au domaine dans le domaine.
- - La validation d'infractions ne tient pas compte de la journée de validité de la vignette, puisque les critères d'acceptation indique qu'il faut entrer l'heure, mais pas la date. Cela pourra être corrigé à la remise 2 si besoin est.
+ - TODO : Est-ce qu'on a une dette technique?
+
+# Notes importantes
+
+ - TODO : Mentionner comment changer la fréquence d'achat de crédits carbones
