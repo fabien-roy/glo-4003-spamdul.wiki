@@ -82,10 +82,10 @@ TODO : Valider, ceci est copié du rapport de la remise 1
  - `Builder` : Afin de construire des objets de domaine avec des valeurs aléatoires toujours valides selon nos règles d'affaire, nos tests utilisent des classes de construction. Nous jumelons ce concept à celui d'`Object Mother`. Au sein de nos tests, on peut retrouver un objet de domaine avec `Object Mother` et sans `Builder`, mais jamais l'opposé.
  - `Dependency Injection` : Nous utilisons des classes d'injection pour chaque module de notre application. Les ressources de notre API REST sont donc enregistrées dans la configuration des ressources de notre serveur avec tous les objets nécessaires au démarrage et au fonctionnement de l'application.
 - `Exception Mapper` : Lorsqu'une exception est lancée dans notre application, nous voulons afficher un message clair à l'utilisateur sous un format JSON approprié et avec le status HTTP associé. Pour cela, nous avons des mappers qui s'occupent de construire et de répondre un objet représentant l'erreur.
+ - `Observer` : Pour la gestion des crédits carbone, et leur réinitialisation à chaque mois, l'`Observer` surveille la date et agit à chaque changement de mois. (Vérifier que j'dis pas n'importe quoi pls)
 
 ## Considérés, mais pas encore implantés
 
- - `Observer` : Pour l'envoi de courriel en écoutant ce qui se passe dans les services. Nous avons décidé de l'omettre pour l'instant, puisque l'utilisation est encore assez simple. Par contre, en ajoutant l'écriture dans la console pour faire office d'envoi postal, nous avons réalisé qu'un `Observer` serait utile. Il sera ajouté à la remise 2.
  - `Strategy` : Pour le calcul du montant dû à cause d'infractions, nous avons pensé injecter une stratégie de calcul à l'objet de domaine `Bill`. Ceci est une amélioration prévue pour la remise 2.
  - `Bridge` : Afin d'obtenir le bon fichier, nous avons pensé utiliser le patron de conception `Bridge`, qui permettrait d'injecter dans nos classes de calcul une classe permettant de lire un fichier et d'en ressortir les données. Nous n'aurions ainsi pas à lier le concept de type de fichier à classe qui ne sert qu'à calculer. Ceci est un changement à venir.
 
