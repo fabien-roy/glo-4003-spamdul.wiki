@@ -4,7 +4,7 @@ La deuxième remise a comme date le 25 octobre 2020.
 
 Au cours de cette itération, nous avons : 
 
- - Continuer notre documentation, soit ce présente rapport et la documentation d'API
+ - Continué notre documentation, soit ce présent rapport et la documentation d'API
  - Complété les récits 6 à 8 de l'aventure 1
  - Corrigé des erreurs de logique diverses suivant la remise 1
  - Implémenté les concepts d'argent et de factures à l'application
@@ -48,7 +48,7 @@ Entre les couches externes et le domaine se retrouvent les couches :
  - `services` : Orchestration du domaine, indications aux différentes classes dans un ordre précis
  - `exceptions` : Les erreurs possibles dans l'application
 
-Notre structure de fichier est composée d'abord en module (`accounts`, `parkings`, ...) puis en couche (`api`, `domain`, ...).
+Notre structure de fichiers est composée d'abord en module (`accounts`, `parkings`, ...) puis en couche (`api`, `domain`, ...).
 
 ## Documentation C4
 
