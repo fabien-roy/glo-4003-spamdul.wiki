@@ -24,7 +24,7 @@ TODO : Valider, ceci est copié du rapport de la remise 1
 
 ## Burndown chart par récit
 
-[![Burndown Chart par récit](https://i.imgur.com/K61P9fK.png)](https://i.imgur.com/kdhzgFM.png)
+[![Burndown Chart par récit](https://i.imgur.com/plNGP9m.png)](https://i.imgur.com/plNGP9m.png)
 
 # Architecture logicielle
 
