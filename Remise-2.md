@@ -26,6 +26,10 @@ TODO : Valider, ceci est copié du rapport de la remise 1
 
 [![Burndown Chart par récit](https://i.imgur.com/plNGP9m.png)](https://i.imgur.com/plNGP9m.png)
 
+Chaque récit a été divisé en plus petites issues. L’objectif était d’avoir des issues indépendantes des autres, ce qui permet à plus d’une personne de travailler sur un récit en parallèle. Sur le burndown chart, nous avons assigné un point à chaque issue de chaque récit, car nous avions estimé qu’ils étaient tous relativement égaux en terme de complexité et de travail à accomplir. 
+Avec du recul, on remarque que pour le récit 7, nos trois issues n’étaient pas vraiment indépendantes, ce qui explique pourquoi les trois issues ont évolués en même temps. Pour la remise 3, il pourrait être intéressant de porter une attention plus prononcée sur la complexité de chaque récit pour éviter ce genre de situation.
+
+
 # Architecture logicielle
 
 TODO : Valider, ceci est copié du rapport de la remise 1
