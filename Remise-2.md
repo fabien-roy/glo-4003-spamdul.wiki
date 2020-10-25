@@ -68,7 +68,7 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ### Component
 
-[![Diagramme C3](https://i.imgur.com/uSVIHZy.png)](https://i.imgur.com/uSVIHZy.png)
+[![Diagramme C3](https://i.imgur.com/LNgnkaY.png)](https://i.imgur.com/LNgnkaY.png)
 
 # Patrons de conception
 
