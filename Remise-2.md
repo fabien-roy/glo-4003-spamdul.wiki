@@ -20,7 +20,7 @@ TODO : Valider, ceci est copié du rapport de la remise 1
 
 ## Burndown chart de tous les récits complétés
 
-[![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/a2Zjko8.png)](https://i.imgur.com/a2Zjko8.png)
+[![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/K61P9fK.png)](https://i.imgur.com/K61P9fK.png)
 
 ## Burndown chart par récit
 
