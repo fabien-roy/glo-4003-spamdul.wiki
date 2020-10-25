@@ -104,4 +104,4 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 
 # Notes importantes
 
- - TODO : Mentionner comment changer la fréquence d'achat de crédits carbones
+ - **Changer la fréquence des achats mensuels de crédits carbones** : Nous avons laissez différentes variables statiques dans `src/main/java/ca/ulaval/glo4003/interfaces/systemtime/SchedulerBuilder.java` afin de tester des fréquences variées.
