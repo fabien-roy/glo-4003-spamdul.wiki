@@ -97,6 +97,7 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 
  - TODO : Est-ce qu'on a d'autres dettes techniques?
  - Les crédits carbones ont une fréquence de rafraîchissement fixe (wording?) pour l'instant, cela sera corrigé pour le livrable 3 pour permettre autant de flexibilité que désiré.
+ - Actuellement, dans la ressource pour les profits, l’année par défaut est hardcodé à 2020. Pourrait être intéressant d’avoir une fonction ou quelque chose qui regarde si le paramètre est null et si oui, retourner l’année courante.
 
 # Notes importantes
 
