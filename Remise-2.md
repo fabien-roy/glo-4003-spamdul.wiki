@@ -64,7 +64,7 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ### Container
 
-[![Diagramme C2](https://i.imgur.com/A9cszU0.png)](https://i.imgur.com/A9cszU0.png)
+[![Diagramme C2](https://i.imgur.com/6cgngbZ.png)](https://i.imgur.com/6cgngbZ.png)
 
 ### Component
 
