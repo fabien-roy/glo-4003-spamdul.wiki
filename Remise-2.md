@@ -99,7 +99,8 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 
 # Dette technique
 
- - TODO : Est-ce qu'on a une dette technique?
+ - TODO : Est-ce qu'on a d'autres dettes techniques?
+ - Les crédits carbones ont une fréquence de rafraîchissement fixe (wording?) pour l'instant, cela sera corrigé pour le livrable 3 pour permettre autant de flexibilité que désiré.
 
 # Notes importantes
 
