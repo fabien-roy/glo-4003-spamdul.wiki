@@ -54,8 +54,6 @@ Notre structure de fichiers est composée d'abord en module (`accounts`, `parkin
 
 ## Documentation C4
 
-TODO : Valider, ceci est copié du rapport de la remise 1
-
 Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https://drive.google.com/file/d/1OjEiBTtHlbEEvKMbJgoSraNoLpzVjnSX/view?usp=sharing) permet de visualiser ces diagrammes dans diagrams.net de façon interactive.
 
 ### Context
