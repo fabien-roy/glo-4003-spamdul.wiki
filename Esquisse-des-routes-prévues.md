@@ -62,7 +62,7 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │   POST : Activation ou désactivation d’un paiement mensuel de crédits carbones
 │   GET : Nombre de crédits carbones
 └─/reports
-  ├─/parkingZones
+  ├─/parkingAreas
   │   GET : Informations (et utilisation) sur les zones de stationnement
   │     Query param : reportType (monthly [default], summary, dayOfMonth)
   │     Query param : month (ce mois-ci [default])
