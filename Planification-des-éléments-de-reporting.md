@@ -4,8 +4,8 @@ Le reporting, c'est compliqué. Beaucoup de concepts seront énumérés ici, ava
 
 * `Event` : Événement se produisant dans l'application. Dans notre cas, on ne couvre que les paiements de factures et les entrées à la guérite.
 * `Report` : Rapport d'événements sur un temps donnés, avec plusieurs paramètres possibles.
-* `Scope` : Période de temps couverte par un rapport.
-* `Period` : Division du `Scope` en périodes de temps égales.
+* `Scope` : Période de temps couverte par des données.
+* `Period` : Regroupement de données pour un `Scope`.
 * `Metric` : Valeur calculée sur une période.
 * `Dimension` : Découpage de périodes selon des critères.
   * Si on a deux dimensions de 2 valeurs possibles chacune, voici le nombre de découpage par période notre rapport comportera : 
@@ -24,11 +24,7 @@ Voici deux modules d'un ancien projet qui peut fortement aider
 
 ## Plan général
 
-* Scopes
-   * None (story 1.5.1)
-   * Year (story 1.7)
-   * Month (story 1.5.2 + 1.5.3)
-* Périodes
+* Scopes/Périodes
    * None (story 1.5.1)
    * Year (une seule année, pour les profits) (story 1.7)
    * Month (un seul mois, pour les gate entries) (story 1.5.2)
