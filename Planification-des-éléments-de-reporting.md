@@ -36,7 +36,7 @@ Voici deux modules d'un ancien projet qui peut fortement aider
    * Consumption type
    * Parking area code
 * Filtres (pas un principe de rapport, mais les `ReportEvent` doivent avoir ça)
-Report event type
+   * Report event type
 * Fonctions d'agrégats
    * Max(`List<ReportPeriod>, ReportMetric`) -> Retourne un `ReportPeriodData`
    * Min(`List<ReportPeriod>, ReportMetric`) -> Retourne un `ReportPeriodData`
