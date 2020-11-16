@@ -31,9 +31,9 @@ Voici deux modules d'un ancien projet qui peut fortement aider
    * Year (story 1.7)
    * Month (story 1.5.2 + 1.5.3)
 * Scopes
-   * None (story 1.5.1)
    * Yearly (story 1.7)
    * Daily (story 1.5.2 + 1.5.3)
+   * Monthly (story 1.5.1)
 * Métrique
    * Profits (story 1.7)
    * Gate entries (story 1.5)
