@@ -47,21 +47,21 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
 │ └─/:initiativeCode
 │     POST : Ajout d’un montant à une initiative
 │     GET : Informations sur une initiative
-├─/profits
-│ ├─/parkingStickers
-│ │   GET : Informations (et utilisation) sur les ventes des vignettes
-│ │     Query param : year
-│ ├─/accessPasses
-│ │   GET : Informations (et utilisation) sur les ventes des accès
-│ │     Query param : year (cette année-ci [default])
-│ │     Query param : byConsumptionType (false [default])
-│ └─/offenses
-│     GET : Informations (et utilisation) sur les ventes des infractions
-│       Query param : year (cette année-ci [default])
 ├─/carbonCredits
 │   POST : Activation ou désactivation d’un paiement mensuel de crédits carbones
 │   GET : Nombre de crédits carbones
 └─/reports
+  ├─/profits
+  │ ├─/parkingStickers
+  │ │   GET : Informations (et utilisation) sur les ventes des vignettes
+  │ │     Query param : year
+  │ ├─/accessPasses
+  │ │   GET : Informations (et utilisation) sur les ventes des accès
+  │ │     Query param : year (cette année-ci [default])
+  │ │     Query param : byConsumptionType (false [default])
+  │ └─/offenses
+  │     GET : Informations (et utilisation) sur les ventes des infractions
+  │       Query param : year (cette année-ci [default])
   ├─/parkingAreas
   │   GET : Informations (et utilisation) sur les zones de stationnement
   │     Query param : reportType (monthly [default], summary, dayOfMonth)
