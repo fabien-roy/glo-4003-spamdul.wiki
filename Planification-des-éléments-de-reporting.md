@@ -35,20 +35,20 @@ Voici deux modules d'un ancien projet qui peut fortement aider
    * Yearly (story 1.7)
    * Daily (story 1.5.2 + 1.5.3)
 * Métrique
-   * Profits
-   * Gate entries
+   * Profits (story 1.7)
+   * Gate entries (story 1.5)
 * Dimensions
-   * Consumption type
-   * Parking area code
+   * Consumption type (story 1.7)
+   * Parking area code (story 1.5)
 * Filtres (pas un principe de rapport, mais les `ReportEvent` doivent avoir ça)
    * Report event type
-* Fonctions d'agrégats
+* Fonctions d'agrégats (story 1.5.2)
    * Max(`List<ReportPeriod>, ReportMetric`) -> Retourne un `ReportPeriodData`
    * Min(`List<ReportPeriod>, ReportMetric`) -> Retourne un `ReportPeriodData`
    * Avg(`List<ReportPeriod>, ReportMetric`) -> Retourne un `ReportMetricData`
 
 Les ReportEvent ont ReportEventType, c’est similaire à BillType, mais on ajoute aussi des types pour les gate entries.
 
-Comment on fait pour summary?
+Comment on fait le sommaire (story 1.5.2)?
 * C’est 3 rapports qu’on fusionne avec un assembleur
 * Les trois fonctions d'agrégats listés plus haut permettent cela
