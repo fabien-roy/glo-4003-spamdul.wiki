@@ -66,7 +66,6 @@ Ceci nous sert de brouillons pour les routes à prévoir, si notre application c
   │   GET : Informations (et utilisation) sur les zones de stationnement
   │     Query param : reportType (monthly [default], summary, dayOfMonth)
   │     Query param : month (ce mois-ci [default])
-  │     Query param : year (cette année-ci [default])
   └─/chargingStations
       GET : Informations (et utilisation) sur les stations de chargement
       Query param : reportType (monthly [default], summary, dayOfMonth)
