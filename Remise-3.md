@@ -20,8 +20,6 @@ Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs)
 
 # Burndown chart
 
-TODO : Valider, ceci est copié du rapport de la remise 1
-
 ## Burndown chart de tous les récits complétés
 
 [![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/9qZFIsm.png)](https://i.imgur.com/9qZFIsm.png)
