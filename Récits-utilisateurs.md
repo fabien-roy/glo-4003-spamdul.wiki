@@ -1,5 +1,23 @@
 Voici les récits utilisateurs fournis par le cours. Notre application est basée sur ces demandes.
 
+# Aventure obligatoir
+
+## Récit 1
+
+En tant qu’Isabelle, je peux acheter un accès pour stationner mon vélo dans le nouveau stationnement pour vélo tous les jours de la semaine pour aller à mes cours de génie logiciel.
+
+### Critère d’acceptation
+ - Je dois indiquer certaines informations sur mon identité
+   - Nom
+   - Date de naissance
+   - Sexe
+   - Âge
+ - Je dois posséder un code d’accès que je vais scanner, car le stationnement est protégé pour éviter le vol de mon vélo de route monté en ultegra.
+ - Le prix de mon code d’accès est de 0$.
+ - J’achète le code d’accès pour toute l’année universitaire courante.
+ - Les accès en vélo doivent se retrouver comme une nouvelle zone de stationnement dans les rapports de Karine. Les vélos ne sont pas dans les moyennes de voiture. Ils sont dans une nouvelle catégorie, stationnement de vélo.
+ - Je veux recevoir le code soit par la poste, au bureau du SSP ou par courriel ​
+
 # Aventure #1
 
 Jérôme, étudiant, vient à l’université avec sa Mazda protégé couleur rouille 1 seule fois par semaine durant toute la session d’automne.
