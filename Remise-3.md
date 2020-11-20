@@ -68,8 +68,6 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 # Patrons de conception
 
-TODO : Valider, ceci est copié du rapport de la remise 1
-
 ## Utilisés dans le logiciel
 
  - `Service layer` : Afin d'orchestrer les opérations dans notre domaine, nous utilisons des classes de service. Celles-ci s'occupent simplement d'administrer qui fait quoi et quand. Ces classes s'occupent de l'ordre logique des choses, plutôt que des algorithmes agissant directement sur les données.
