@@ -1,6 +1,6 @@
 Voici les récits utilisateurs fournis par le cours. Notre application est basée sur ces demandes.
 
-# Aventure obligatoir
+# Aventure obligatoire
 
 ## Récit 1
 
