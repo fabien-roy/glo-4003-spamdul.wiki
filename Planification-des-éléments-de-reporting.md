@@ -1,5 +1,9 @@
 Cette planification ne couvre que les aventures 1 et 2. Le reporting pour les stations de chargement sera à ajouter ici.
 
+Voici un diagramme qui sert de référence pour l'architecture des rapports : 
+
+[![Architecture des rapports](https://i.imgur.com/XomfRNM.png)](https://i.imgur.com/XomfRNM.png)
+
 ## Explication des termes de reporting
 
 Le reporting, c'est compliqué. Beaucoup de concepts seront énumérés ici, avant une bonne explication de ce dont on a besoin pour le reporting dans l'application.
