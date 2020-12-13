@@ -75,7 +75,7 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ## Considérés, mais pas retenus
 
-Au courant de la remise 4, aucun patron de conception n'a été considéré mais pas retenu.
+Au courant de la remise 4, aucun patron de conception n'a été considéré et donc aucun n’a été retenu.
 
 # API
 
