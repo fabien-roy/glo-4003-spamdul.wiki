@@ -45,15 +45,27 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ### Context
 
-[![Diagramme C1](https://i.imgur.com/AAR3R34.png)](https://i.imgur.com/AAR3R34.png)
+[![Diagramme C1](https://i.imgur.com/xXQ0N0f.png)](https://i.imgur.com/xXQ0N0f.png)
 
 ### Container
 
-[![Diagramme C2](https://i.imgur.com/KUsYHdS.png)](https://i.imgur.com/KUsYHdS.png)
+[![Diagramme C2](https://i.imgur.com/om7Qrn0.png)](https://i.imgur.com/om7Qrn0.png)
 
-### Component
+### Component 
 
-[![Diagramme C3](https://i.imgur.com/bS35PhQ.png)](https://i.imgur.com/bS35PhQ.png)
+[![Diagramme C3](https://i.imgur.com/kdiZpb5.png)](https://i.imgur.com/kdiZpb5.png)
+
+#### Component (étudiant)
+
+[![Diagramme C3 (étudiant)](https://i.imgur.com/e85R7fD.png)](https://i.imgur.com/e85R7fD.png)
+
+#### Component (gestionnaire)
+
+[![Diagramme C3 (gestionnaire)](https://i.imgur.com/rtTV52b.png)](https://i.imgur.com/rtTV52b.png)
+
+#### Component (surveillant)
+
+[![Diagramme C3 (surveillant)](https://i.imgur.com/rmyhfg1.png)](https://i.imgur.com/rmyhfg1.png)
 
 # Patrons de conception
 
