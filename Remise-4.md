@@ -1,16 +1,9 @@
-TODO : Ceci est copié de la remise 3, on doit mettre à jour.
-
-La troisième remise a comme date le 20 novembre 2020.
+La quatrième remise a comme date le 13 décembre 2020.
 
 Au cours de cette itération, nous avons :
-
- - Continué notre documentation, soit ce présent rapport et la documentation d'API;
- - Continué le développement des tests end-to-end;
- - Complété le récit 5 de l’aventure 1;
- - Complété les récits 1 à 3 de l’aventure 2;
- - Ajouté un concept complet de production de rapports;
- - Ajouté une initiative de financement pour les crédits carbones;
- - Corrigé l’achat de passe afin d’utiliser un principe de période de temps, comme les sessions et les jours de la semaine pour une session.
+ - Complété le récit obligatoire
+ - Ajouté des descriptions précises pour les erreurs
+ - Amélioré la qualité de notre code
 
 # Récits
 
@@ -19,15 +12,15 @@ Les récits utilisateurs sont présentés sur [notre wiki](Récits-utilisateurs)
  - Remise 1 : Aventure 1, récits 1 à 4
  - Remise 2 : Aventure 1, récits 6 à 8
  - Remise 3 : Aventure 1, récit 5, et aventure 2, récits 1 à 3
+ - Remise 4 : Aventure obligatoire, récit 1
 
 # Burndown chart
 
 ## Burndown chart de tous les récits complétés
 
-[![Burndown Chart de tous les récits divisés en issues](https://i.imgur.com/9qZFIsm.png)](https://i.imgur.com/9qZFIsm.png)
+[![Burndown Chart de tous les récits complétés]https://i.imgur.com/GKHjIVo.png)](https://i.imgur.com/GKHjIVo.png)
 
-Lors de cette itération, chaque récit a été divisé en plus petites tâches par rapport à l’itération précédente. L’objectif était d’avoir des tâches indépendantes des autres, ce qui permettait à plus d’une personne de travailler sur un récit en parallèle. Sur le burndown chart, nous avons assigné un point à chaque tâche de chaque récit, car nous avions estimé qu’ils étaient tous relativement égaux en termes de complexité et de travail à accomplir.
-
+Lors de cette itération, chaque récit a été divisé de la même manière que l’itération précédente, soit en plus petites tâches, car cette approche avait bien fonctionné à l’itération 3. L’objectif était d’avoir des tâches indépendantes des autres, ce qui permettait à plus d’une personne de travailler sur un récit en parallèle. Sur le burndown chart, nous avons assigné un point à chaque tâche de chaque récit, car nous avions estimé qu’ils étaient tous relativement égaux en termes de complexité et de travail à accomplir.
 
 # Architecture logicielle
 
@@ -42,11 +35,7 @@ Nos couches externes (les ports) sont :
  - `console` : L'écriture dans la console (pour remplacer l'envoi par la poste)
  - `systemtime` : Le temps du système (pour les “schedulers”)
 
-Entre les couches externes et le domaine se retrouvent les couches :
-
- - `assemblers` : Pont entre les DTOs et objets de domaines
- - `services` : Orchestration du domaine, indications aux différentes classes dans un ordre précis
- - `exceptions` : Les erreurs possibles dans l'application
+Entre les couches externes et le domaine se retrouvent la couche de service, qui contient les services de domaine, les assembleurs et les convertisseurs.
 
 Notre structure de fichiers est composée d'abord en module (`accounts`, `parkings`, ...) puis en couche (`api`, `domain`, ...).
 
@@ -81,13 +70,12 @@ Le diagramme C4 a été fait avec diagrams.net (ancien draw.io). [Ce lien](https
 
 ## Considérés, mais pas encore implantés
 
- - `Pipe and Filter`: Lors de la création de requêtes vers les `Repository`, nous utilisons un concept de `Builder` qui n’en est pas vraiment un. Il faudrait plutôt utiliser des `Pipe and Filter` car les `Builder` utilisés ont besoin de tous les paramètres envoyés dans ses méthodes afin de créer les requêtes. Ceci sera fait pour l’itération 4.
- - `Strategy` : Pour le calcul du montant dû à cause d'infractions, nous avons pensé injecter une stratégie de calcul à l'objet de domaine `Bill`. Ceci était une amélioration prévue pour la remise 3, mais qui n’a pas pu être implémentée tout de suite. Le même genre de logique pourrait être appliqué aux vignettes de stationnement et aux passes d’accès.
- - `Bridge` : Afin d'obtenir le bon fichier, nous avons pensé utiliser le patron de conception `Bridge`, qui permettrait d'injecter dans nos classes de calcul une classe permettant de lire un fichier et d'en ressortir les données. Nous n'aurions ainsi pas à lier le concept de type de fichier à classe qui ne sert qu'à calculer. Ceci est un changement à venir.
+ - `Strategy` : Pour le calcul du montant dû à cause d'infractions, nous avons pensé injecter une stratégie de calcul à l'objet de domaine `Bill`. Ceci était une amélioration prévue si d’autres itérations étaient à faire, mais qui n’a pas pu être implémentée tout de suite. Le même genre de logique pourrait être appliqué aux vignettes de stationnement et aux passes d’accès.
+ - `Bridge` : Afin d'obtenir le bon fichier, nous avons pensé utiliser le patron de conception `Bridge`, qui permettrait d'injecter dans nos classes de calcul une classe permettant de lire un fichier et d'en ressortir les données. Nous n'aurions ainsi pas à lier le concept de type de fichier à classe qui ne sert qu'à calculer. Ça serait à implémenter si d’autres itérations étaient à faire.
 
 ## Considérés, mais pas retenus
 
-Au courant de la remise 3, aucun patron de conception n'a été considéré mais pas retenu.
+Au courant de la remise 4, aucun patron de conception n'a été considéré mais pas retenu.
 
 # API
 
@@ -95,12 +83,12 @@ Les routes disponibles dans nos [GitHub Pages](https://glo4003ul.github.io/a20-e
 
 # Dette technique
 
- - Les crédits carbones ont une fréquence de rafraîchissement fixe pour l'instant, cela sera corrigé pour le livrable 4 pour permettre autant de flexibilité que désiré.
+ - Les crédits carbones ont une fréquence de rafraîchissement fixe pour l'instant.
  - Actuellement, dans les ressources pour générer les rapports de profits, l’année par défaut est fixée dans le code à 2020. Il pourrait être intéressant d’avoir une fonction ou quelque chose qui regarde si le paramètre est nul et si oui, retourner l’année courante.
  - Les rapport d’utilisation par zones de stationnements utilisent l’année courante comme période pour la création de rapport. Ceci n’est pas exactement tel que demandé dans le récit 5 de l’aventure 1 et doit donc être révisé.
  - En créant le module de temps, nous avons supposé que le fuseau horaire était celui utilisé par le système. Une bonne amélioration serait de la définir dans une classe de configuration et de s’en servir partout dans l’application.
  - Lors de l’accès à la guérite, l’utilisateur doit préciser la date et l’heure ainsi que le numéro de sa passe d’accès. Pour la création de rapports des zones de stationnement, à ce moment, il nous faut le code de la zone de stationnement. Nous avons donc ajouté un code de zone de stationnement optionnel, car il y a des piétons, à la création d’une passe d’accès. Ceci est sûrement à revoir.
- - Certaines routes doivent être protégées par de l’authentification. Cela sera fait à l’itération 4.
+ - La validation d’infraction pour un temps d’accès dépassé n’est actuellement pas implémentée. Donc, si un utilisateur entre à la guérite et y reste plus longtemps que son temps permis, il ne recevra pas d’infraction si un agent vérifie sa vignette de stationnement. Ceci est dû à un problème d’architecture : il n’y a pas actuellement de façon d’obtenir la passe d’accès associée à une vignette de stationnement. Cette partie du domaine est donc à revoir.
 
 # Notes importantes
 
